@@ -66,6 +66,7 @@ python -m http.server 4174 --bind 127.0.0.1 --directory out
 | `/skills/amazon-product-radar/` | Amazon Product Radar 私有 Skill 案例展示、工作流程与历史报告效果 |
 | `/agents/` | Agent 作品列表，目前 1 件作品 |
 | `/learning/` | 学习与技术积累列表 |
+| `/windbell-creek/` | 风铃溪 · 桥头来信（第四版），支持 WebGL 2 的浏览器可直接漫游村庄、切换视角和光照 |
 | `/live2d-showcase/` | Live2D 交互展示：原音轨播放、动作、表情、换装、瞳色与镜头控制 |
 | `/learning/virtual-character-video/` | 三条虚拟角色成片及序列帧、Live2D、配音与导出的制作复盘 |
 
