@@ -31,13 +31,16 @@ export function ToolProjectShowcase({ project }: { project: Project }) {
             <div><dt>分发方式</dt><dd>{project.delivery}</dd></div>
           </dl>
           <div className="tool-project__actions">
-            {project.links.map((link, index) => (
-              <a key={link.href} className={`candy-button ${index === 0 ? "candy-button--primary" : "candy-button--secondary"}`} href={link.href} target="_blank" rel="noopener noreferrer">
+            {project.links.map((link) => link.download ? (
+              <a key={link.href} className="candy-button candy-button--primary" href={publicAsset(link.href)} download>
+                {link.label} {project.sourceVersion}<span aria-hidden="true">↓</span>
+              </a>
+            ) : (
+              <a key={link.href} className="candy-button candy-button--secondary" href={link.href} target="_blank" rel="noopener noreferrer">
                 {link.label}<span aria-hidden="true">↗</span><span className="sr-only">（新标签页打开）</span>
               </a>
             ))}
           </div>
-          <p className="tool-project__version">本页介绍基于 {project.sourceVersion}；下载版本以 GitHub 发布页为准。</p>
         </div>
       </div>
 

@@ -354,7 +354,6 @@ a:focus-visible, button:focus-visible {
 .tool-project__facts dd { margin: 0; font-size: 13px; }
 .tool-project__actions { display: flex; flex-wrap: wrap; gap: 15px; margin-top: 25px; }
 .tool-project__actions .candy-button { min-height: 52px; font-size: 14px; gap: 12px; }
-.tool-project__version { margin-top: 18px; font-size: 11px; }
 .tool-project__story {
   margin-top: 28px;
   padding: 36px 42px 40px;

@@ -70,9 +70,9 @@ python -m http.server 4174 --bind 127.0.0.1 --directory out
 | `/live2d-showcase/` | Live2D 交互展示：原音轨播放、动作、表情、换装、瞳色与镜头控制 |
 | `/learning/virtual-character-video/` | 三条虚拟角色成片及序列帧、Live2D、配音与导出的制作复盘 |
 
-像素光标介绍基于用户确认的 v0.1.1 资料。下载链接指向 [GitHub 发布页](https://github.com/wzh20010805-boop/pointer-tool/releases/latest)，源码与说明指向 [pointer-tool 仓库](https://github.com/wzh20010805-boop/pointer-tool)。这些链接是作品入口，本网页源代码仍属于 personal-website 项目。
+像素光标 v0.2.0 提供蓝发女仆和白色小龙娘两套主题。详情页直接下载 `public/downloads/PixelCursor-v0.2.0-win.zip`，源码与说明指向 [pointer-tool 仓库](https://github.com/wzh20010805-boop/pointer-tool)。
 
-`public/images/tools/pixel-cursor-overview.png` 来自用户提供的真实软件截图，原始尺寸 1246 × 863。列表和详情共用该图片，完整等比例展示，不裁掉软件界面。网页不包含工具程序或安装包，也没有添加许可证或商用授权声明。
+`public/images/tools/pixel-cursor-overview.png` 为新版软件截图，原始尺寸 1240 × 826。截图和压缩包内的 102 个 CUR、ANI 文件均与 [边缘修正版 fdd3eea](https://github.com/wzh20010805-boop/pointer-tool/commit/fdd3eeabb0629946dede8776a69c68b6e707c263) 一致。
 
 `public/images/skills/amazon-product-radar/` 保存 Amazon Product Radar 的六张真实历史报告截图。页面将 2026-09-14 的内容明确标注为历史案例，不把评分、证据置信或 AI 判断描述为当前实时推荐；该私人项目不提供仓库、源码、下载或安装入口。
 

@@ -16,7 +16,7 @@ export interface Project {
   cover: { src: string; alt: string; width: number; height: number } | null;
   detailHref: string;
   standalone?: boolean;
-  links: { href: string; label: string }[];
+  links: { href: string; label: string; download?: boolean }[];
   isPlaceholder: boolean;
   published: boolean;
   sourceVersion: string;
@@ -38,46 +38,49 @@ export const projects: Project[] = [{
   id: "pixel-cursor",
   title: "像素光标 · Pixel Cursor",
   category: "tools",
-  description: "为 Windows 换上一套像素风鼠标光标，先预览效果，再选择尺寸并应用主题。",
+  description: "为 Windows 换上蓝发女仆或白色小龙娘光标。每套主题都有 17 种状态，支持 32、48、64 像素，选好后可以先试用再应用。",
   motivation: [
     "最近，网上那条“吃白饭的蓝色大肥鱼”火了。它是与 DeepSeek 相关的非官方二创形象，我也非常喜欢。",
     "看到 GitHub 上已经有人把它做成桌宠，让它融入日常生活、学习和工作，陪伴我们，我也冒出了一个想法：能不能做一个大肥鱼的鼠标指针？",
     "抱着这个想法，我开始尝试，于是就有了现在这款修改鼠标指针的工具——像素光标 · Pixel Cursor。",
   ],
   status: "Windows 便携工具",
+  detailLabel: "查看介绍与下载",
+  coverCaption: "v0.2.0 · 双主题版",
   cover: {
     src: "/images/tools/pixel-cursor-overview.png",
-    alt: "像素光标软件真实界面：光标主题状态预览、尺寸选择、应用主题与恢复方案按钮",
-    width: 1246,
-    height: 863,
+    alt: "像素光标双主题界面，左侧可选蓝发女仆和白色小龙娘，中间展示白色小龙娘的 17 种光标状态",
+    width: 1240,
+    height: 826,
   },
   detailHref: "/tools/pixel-cursor/",
   links: [
-    { href: "https://github.com/wzh20010805-boop/pointer-tool/releases/latest", label: "前往 GitHub 下载" },
+    { href: "/downloads/PixelCursor-v0.2.0-win.zip", label: "下载 Windows 便携版", download: true },
     { href: "https://github.com/wzh20010805-boop/pointer-tool", label: "查看源码与说明" },
   ],
   isPlaceholder: false,
   published: true,
-  sourceVersion: "v0.1.1",
+  sourceVersion: "v0.2.0",
   requirements: ["Windows 10 / 11", ".NET Framework 4.8"],
-  delivery: "Windows 便携包；完整解压后运行 PixelCursor.exe。",
+  delivery: "ZIP 便携包 · 约 714 KB，解压即用，无需管理员权限。",
   features: [
+    "两套主题都包含 15 种静态光标和“等待”“后台运行”两种四帧动画。新版清理了光标边缘的杂色，保留了原来的点击位置。",
     "先预览，再决定：查看普通选择、文本选择、链接选择和后台运行等状态，点击状态卡片后，还能在右侧放大预览区看清光标的形状与细节。",
     "选择顺眼的尺寸：提供 32、48、64 像素三档大小，配合“尺寸预览”对比效果。选好主题和尺寸后，再点击“应用这个主题”。",
     "在程序里试一试：内置文字、链接和可拖动边缘的测试区域，可以体验选中文字、指向链接、调整边缘等日常操作时的光标效果。",
     "应用主题，也能恢复：手动应用后，会更改当前用户的 Windows 光标方案。需要换回时，可以选择“恢复原方案”，或“恢复 Windows 默认”；关闭程序不会自动恢复。",
   ],
-  cursorPreviewCaption: "以下选取软件截图中蓝发角色主题的四个常见状态，展示为静态画面。",
+  cursorPreviewCaption: "白色小龙娘主题的四种状态，截自新版软件界面。后台运行动画仅展示其中一帧。",
   cursorStates: [
-    { id: "normal", title: "普通选择", description: "日常指向按钮、图标和其他可选择项目时使用。", viewBox: "298 224 56 56" },
-    { id: "text", title: "文本选择", description: "在可编辑或可选中的文字区域，帮助定位文字。", viewBox: "430 224 56 56" },
-    { id: "link", title: "链接选择", description: "指向可点击的链接时，提示这里可以打开。", viewBox: "563 224 56 56" },
-    { id: "working", title: "后台运行", description: "程序正在处理任务时使用的状态；这里展示截图中的一帧。", viewBox: "430 591 56 56" },
+    { id: "normal", title: "普通选择", description: "日常指向按钮、图标和其他可选择项目时使用。", viewBox: "294 193 54 54" },
+    { id: "text", title: "文本选择", description: "在可编辑或可选中的文字区域，帮助定位文字。", viewBox: "424 193 54 54" },
+    { id: "link", title: "链接选择", description: "指向可点击的链接时，提示这里可以打开。", viewBox: "554 193 54 54" },
+    { id: "working", title: "后台运行", description: "程序在后台处理任务，仍可操作其他窗口。", viewBox: "424 561 54 54" },
   ],
   steps: [
-    "前往 GitHub 发布页，选择适合的 Windows 工具包。",
-    "完整解压压缩包，保留文件夹中的配套资源。",
-    "运行 PixelCursor.exe，选择主题和尺寸后点击“应用这个主题”。",
+    "点击上方的“下载 Windows 便携版”，完整解压 ZIP 文件，保留所有配套文件。",
+    "双击 PixelCursor.exe，在左侧选择蓝发女仆或白色小龙娘。把鼠标移到状态卡片上试用，点击可放大查看。",
+    "选择尺寸后点击“应用这个主题”。以后每次调整尺寸，都需要再次点击应用。",
   ],
   notice: "本工具会修改当前用户的 Windows 光标方案。关闭程序不会自动撤销已应用的主题，需要恢复时请使用恢复功能。当前展示版本未进行代码签名，Windows 可能提示未知发布者。不同系统版本、缩放设置及软件自身的光标行为可能影响效果；详细说明以仓库 README 和发布页为准。",
 }, {
