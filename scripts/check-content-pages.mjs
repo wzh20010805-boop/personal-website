@@ -93,7 +93,7 @@ try {
       };
     });
     verify(measured.src === screenshotPath, `${route} 截图不是用户提供的本地素材`);
-    verify(measured.complete && measured.naturalWidth === 1240 && measured.naturalHeight === 826, `${route} 截图未加载或原始尺寸不正确`);
+    verify(measured.complete && measured.naturalWidth === 1240 && measured.naturalHeight === 840, `${route} 截图未加载或原始尺寸不正确`);
     verify(measured.alt.trim().length > 0, `${route} 截图缺少替代文字`);
     verify(measured.objectFit === "contain" && measured.withinContainer && measured.width > 0 && measured.height > 0, `${route} 截图未完整显示`);
     imageChecks.push({ route, width, ...measured });
@@ -151,7 +151,7 @@ try {
   verify((await page.locator(".breadcrumb [aria-current='page']").innerText()).includes("像素光标"), "详情页面包屑缺少当前作品名");
 
   const download = page.locator(".tool-project__actions a[download]");
-  verify(await download.getAttribute("href") === "/downloads/PixelCursor-v0.2.0-win.zip", "像素光标下载地址不正确");
+  verify(await download.getAttribute("href") === "/downloads/PixelCursor-v0.3.1-win.zip", "像素光标下载地址不正确");
   const externalLinks = page.locator(".tool-project__actions a:not([download])");
   const externalHrefs = await externalLinks.evaluateAll((links) => links.map((link) => link.getAttribute("href")));
   verify(JSON.stringify(externalHrefs) === JSON.stringify([
